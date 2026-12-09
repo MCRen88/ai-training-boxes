@@ -2,6 +2,8 @@
 
 Сторінка вибору боксу: https://mcren88.github.io/ai-training-boxes/
 
+Опитування на старт заняття 1: https://mcren88.github.io/ai-training-boxes/poll.html
+
 Шість боксів практичних завдань для заняття 1. Клацніть на коробку, завантажте ZIP,
 розпакуйте в окрему теку й відкрийте її в Antigravity (`File → Open Folder`).
 Почніть із файлу `ЗАВДАННЯ.md`.
