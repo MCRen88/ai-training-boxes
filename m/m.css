@@ -1202,3 +1202,7 @@ body { overflow: auto; }
   .page .topbar .tb-sec, .page .topbar .tb-sep:has(+ .tb-sec) { display: none; }
 }
 .doc code, .code pre { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
+.doc table, .doc th, .doc td { overflow-wrap: normal; word-break: normal; hyphens: auto; }
+.doc th { white-space: nowrap; }
+@media (max-width: 720px) { .doc table { display: block; overflow-x: auto; } .doc th { white-space: normal; } }
+.page > * { min-width: 0; }
