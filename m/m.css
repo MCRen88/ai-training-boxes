@@ -1196,5 +1196,9 @@ body { overflow: auto; }
   .doc { padding: 1.3rem 1.1rem; font-size: 1rem; }
   .hero h1 { font-size: 1.8rem; }
   .code pre { padding-right: 1.1rem; padding-top: 2.6rem; }
+  .bar { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .bar .back { grid-column: 1 / -1; justify-self: start; }
+  .bar .btn { justify-content: center; font-size: .8rem; padding: .5rem .6rem; }
+  .page .topbar .tb-sec, .page .topbar .tb-sep:has(+ .tb-sec) { display: none; }
 }
 .doc code, .code pre { font-variant-ligatures: none; font-feature-settings: "liga" 0, "calt" 0; }
