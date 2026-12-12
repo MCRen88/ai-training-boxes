@@ -11,5 +11,3 @@ document.querySelectorAll('.code').forEach((box) => {
   const b = document.createElement('button'); b.className = 'btn copy'; b.type = 'button'; b.textContent = '⧉ Копіювати';
   b.addEventListener('click', () => copyText(box.querySelector('code').textContent.replace(/\n$/, ''), b)); box.appendChild(b);
 });
-const all = document.getElementById('copyAll');
-if (all) all.addEventListener('click', () => copyText(document.getElementById('raw').value, all));
