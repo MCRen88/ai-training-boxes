@@ -1206,3 +1206,16 @@ body { overflow: auto; }
 .doc th { white-space: nowrap; }
 @media (max-width: 720px) { .doc table { display: block; overflow-x: auto; } .doc th { white-space: normal; } }
 .page > * { min-width: 0; }
+/* Task boxes 1-6: one colour each, shared by the box table and the "Бокс N." headings. */
+.doc .boxtag[data-box="1"] { --bx: #2563c9; }
+.doc .boxtag[data-box="2"] { --bx: #18733f; }
+.doc .boxtag[data-box="3"] { --bx: #9a5208; }
+.doc .boxtag[data-box="4"] { --bx: #c2362b; }
+.doc .boxtag[data-box="5"] { --bx: #7a42c4; }
+.doc .boxtag[data-box="6"] { --bx: #0b6c77; }
+.doc h3.boxtag {
+  color: var(--bx); background: color-mix(in srgb, var(--bx) 11%, transparent);
+  border-left: 6px solid var(--bx); border-radius: 0 8px 8px 0;
+  padding: .45em .8em; margin-top: 2.2em;
+}
+.doc td.boxtag { color: var(--bx); font-weight: 700; box-shadow: inset 5px 0 0 var(--bx); padding-left: .85em; }
